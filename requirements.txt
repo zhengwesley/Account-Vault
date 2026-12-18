@@ -1,0 +1,2 @@
+pykeepass==4.2.0
+PySide6-Essentials>=6.10,<7

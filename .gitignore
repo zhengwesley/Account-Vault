@@ -1,0 +1,9 @@
+.venv/
+.runtime/
+*.[kK][dD][bB][xX]*
+*.keyx
+*.key
+.env
+__pycache__/
+.ruff_cache/
+*.log

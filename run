@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+# Terminal launches may lack the desktop session's Qt input method setting.
+if [ -z "${QT_IM_MODULE:-}" ] && pgrep -u "$(id -u)" -x fcitx5 >/dev/null 2>&1; then
+ export QT_IM_MODULE=fcitx
+fi
+if [ -d .runtime ]; then
+ export PYTHONPATH="$PWD/.runtime/python"
+ export LD_LIBRARY_PATH="$PWD/.runtime${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+ exec /usr/bin/python3 -s app.py
+fi
+exec .venv/bin/python app.py

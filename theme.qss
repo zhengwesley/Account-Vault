@@ -1,0 +1,18 @@
+QWidget {font: 14px "Noto Sans CJK SC"; color:#19343b; background:#f1f5f6}
+QFrame#card,QListWidget,QTabWidget::pane {background:white;border:1px solid #d6e3e5;border-radius:14px}
+QLabel,QFrame#card QWidget#info {background:transparent}
+QLabel#title {font-size:26px;font-weight:700}
+QLabel#heading {font-size:21px;font-weight:700}
+QLabel#brand {color:#03756b;font-weight:700}
+QLabel#muted {color:#536b74;font-size:13px}
+QPushButton, QLineEdit, QComboBox {border:1px solid #cedbdd; border-radius:7px; background:white; padding:7px 10px; min-height:20px}
+QLineEdit:focus,QComboBox:focus {border:1px solid #008276}
+QPushButton:hover {background:#e4f6f2}
+QPushButton#primary {background:#036d65;color:white;border:1px solid #036d65;font-weight:600}
+QPushButton#primary:hover {background:#005750}
+#danger {color:#ac3334}
+QListWidget {padding:7px;outline:0}
+QListWidget::item {padding:12px;border-radius:8px}
+QListWidget::item:selected {background:#d9f3eb;color:#00584f}
+QTabBar::tab {padding:10px 20px}
+QTabBar::tab:selected {color:#006e60;border-bottom:2px solid #006e60}
